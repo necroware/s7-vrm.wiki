@@ -15,7 +15,8 @@
 - L2 Cache is only available for Intel Pentium/MMX CPUs
 
 ## Mods required to populate VRM header
-The 0 Ohm resistors to remove (the silk layer is somewhat hard to read, but I hope I got the names right):
+Following 0 Ohm resistors have to be removed:
  - R2M5, R3M4, R3M2, R3M5, R3M6, R4K3, R5L1
 
-<img alt="image" src="https://github.com/user-attachments/assets/887c6c1d-4c89-4f1a-bbfb-c116e8e3f6ca" />
+The silk layer is somewhat hard to read, but I hope I got the names right. See the image:
+<img width=480 alt="image" src="https://github.com/user-attachments/assets/887c6c1d-4c89-4f1a-bbfb-c116e8e3f6ca" />
