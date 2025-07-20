@@ -1,2 +1,21 @@
 ## Retro Web Entry
-https://theretroweb.com/motherboards/s/intel-advanced-atx-thor
+- https://theretroweb.com/motherboards/s/intel-advanced-atx-thor
+
+## Good
+- Completely correct VRM specs implementation (Plane-Separation, Sense-Pin etc.)
+- If the VRM header is not populated, some resistors have to be removed to separate the Core and I/O voltage planes
+- Switching on-board voltage regulator which is used for single-voltage CPUs and/or I/O
+- Multipliers correctly implemented, no need for pull-ups required
+- Multiplier 3x is hidden behind RSVD jumper settings
+- Much better MR.BIOS is available as alternative to the original AMI BIOS
+
+## Bad
+- AMI BIOS doesn't POST with unknown CPUs like K6-2
+- MR.BIOS is able to POST, but doesn't correctly detect K6-2
+- L2 Cache is only available for Intel Pentium/MMX CPUs
+
+## Mods required to populate VRM header
+The 0 Ohm resistors to remove (the silk layer is somewhat hard to read, but I hope I got the names right):
+ - R2M5, R3M4, R3M2, R3M5, R3M6, R4K3, R5L1
+
+<img width="1280" height="1182" alt="image" src="https://github.com/user-attachments/assets/887c6c1d-4c89-4f1a-bbfb-c116e8e3f6ca" />
