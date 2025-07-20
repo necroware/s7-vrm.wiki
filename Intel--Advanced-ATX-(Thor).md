@@ -18,4 +18,4 @@
 The 0 Ohm resistors to remove (the silk layer is somewhat hard to read, but I hope I got the names right):
  - R2M5, R3M4, R3M2, R3M5, R3M6, R4K3, R5L1
 
-<img width="1280" height="1182" alt="image" src="https://github.com/user-attachments/assets/887c6c1d-4c89-4f1a-bbfb-c116e8e3f6ca" />
+<img alt="image" src="https://github.com/user-attachments/assets/887c6c1d-4c89-4f1a-bbfb-c116e8e3f6ca" />
