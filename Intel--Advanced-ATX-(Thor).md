@@ -1,2 +1,1 @@
-Retro Web Entry: [Intel](https://theretroweb.com/manufacturers/207)
- Advanced/ATX (Thor)
+Retro Web Entry: https://theretroweb.com/motherboards/s/intel-advanced-atx-thor
