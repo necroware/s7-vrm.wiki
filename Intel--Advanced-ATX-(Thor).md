@@ -1,5 +1,8 @@
-## Retro Web Entry
-- https://theretroweb.com/motherboards/s/intel-advanced-atx-thor
+## Summary
+- S7-VRM is fully supported
+- Board is fully working with Pentium MMX
+- Board works with K6-2 at up to 400MHz with limitations
+- [Retro Web Entry](https://theretroweb.com/motherboards/s/intel-advanced-atx-thor)
 
 ## Good
 - Completely correct VRM specs implementation (Plane-Separation, Sense-Pin etc.)
@@ -11,7 +14,7 @@
 
 ## Bad
 - AMI BIOS doesn't POST with unknown CPUs like K6-2
-- MR.BIOS is able to POST, but doesn't correctly detect K6-2
+- MR.BIOS is able to POST with K6-2, but doesn't correctly detect the CPU
 - L2 Cache is only available for Intel Pentium/MMX CPUs
 
 ## Mods required to populate VRM header
