@@ -1,5 +1,5 @@
 ## Summary
-- S7-VRM is fully supported
+- S7-VRM is fully supported in all of the revisions
 - Board is fully working with Pentium MMX
 - Board works with K6-2 at up to 400MHz with limitations
 - [Retro Web Entry](https://theretroweb.com/motherboards/s/intel-advanced-atx-thor)
