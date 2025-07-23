@@ -5,7 +5,7 @@
 Following mainboards were tested with S7-VRM. All of those have a VRM header, or at least a place to solder one. Some of the boards work out of the box, some work with limitations and/or need additional mods and fixes. Please see details for each mainboard below. If a mainboard is not listed here, it is potentially not compatible. If you want to add a mainboard to the list of tested models, please open an issue and supply the required information there.
 
 - [Intel Advanced/ATX (Thor)](https://github.com/necroware/s7-vrm/wiki/Intel--Advanced-ATX-(Thor))
-- [Asus P/I-P55TP4XE](https://github.com/necroware/s7-vrm/wiki/asus--p-i-p55tp4xe)
+- [Asus P/I-P55TP4XE](https://github.com/necroware/s7-vrm/wiki/Asus--P-I%E2%80%90P55TP4XE)
 - [Gigabyte GA-586ATE](https://github.com/necroware/s7-vrm/wiki/Gigabyte--GA%E2%80%90586ATE)
 
 ## How to test a board which is not yet listed?
