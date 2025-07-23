@@ -6,6 +6,7 @@ Following mainboards were tested with S7-VRM. All of those have a VRM header, or
 
 - [Intel Advanced/ATX (Thor)](https://github.com/necroware/s7-vrm/wiki/Intel--Advanced-ATX-(Thor))
 - [Gigabyte GA-586ATE](https://github.com/necroware/s7-vrm/wiki/Gigabyte--GA-586ATE)
+                    
 
 ## How to test a board which is not yet listed?
 
