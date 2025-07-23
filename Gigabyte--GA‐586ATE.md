@@ -1,16 +1,10 @@
 ## Summary
-- S7-VRM is partially supported at any revision
+- All revisios of S7-VRM are supported _**with limitations**_
+- VI/O and +3.3V are hardwired, so single voltage doesn't work with S7-VRM
 - Works with Pentium MMX and K6-2 at up to 400MHz
 - Needs multiplier and BIOS mods
-- [Retro Web Entry](https://theretroweb.com/motherboards/s/gigabyte-ga-586ate)
-
-## Good
-- Mostly correct VRM specs implementation
 - L2 cache works properly, also as L3 with AMD K6-2+/3+
-
-## Bad
-- VI/O and +3.3V are hardwired, so single voltage doesn't work with S7-VRM
-- Multiplier doesn't work properly out of the box
+- [Retro Web Entry](https://theretroweb.com/motherboards/s/gigabyte-ga-586ate)
 
 ## Mods required
 - 10K pull-up resistor from BF0 to VI/O needed to fix multiplier on MMX and K6-2
