@@ -7,6 +7,7 @@ Following mainboards were tested with S7-VRM. All of those have a VRM header, or
 - [Asus P/I-P55TP4XE](https://github.com/necroware/s7-vrm/wiki/Asus--P-I%E2%80%90P55TP4XE)
 - [Gigabyte GA-586ATE](https://github.com/necroware/s7-vrm/wiki/Gigabyte--GA%E2%80%90586ATE)
 - [Intel Advanced/ATX (Thor)](https://github.com/necroware/s7-vrm/wiki/Intel--Advanced-ATX-(Thor))
+- [Shuttle HOT-541](https://github.com/necroware/s7-vrm/wiki/shuttle--Hot%E2%80%90541)
 
 ## How to test a board which is not yet listed?
 
