@@ -8,6 +8,8 @@ Following mainboards were tested with S7-VRM. All of those have a VRM header, or
 - [Gigabyte GA-586ATE](https://github.com/necroware/s7-vrm/wiki/Gigabyte--GA%E2%80%90586ATE)
 - [Intel Advanced/ATX (Thor)](https://github.com/necroware/s7-vrm/wiki/Intel--Advanced-ATX-(Thor))
 - [Shuttle HOT-541](https://github.com/necroware/s7-vrm/wiki/Shuttle--HOT%E2%80%90541)
+- [IBM Aptiva 2168-931](https://github.com/necroware/s7-vrm/issues/6)
+- [IBM PC 330 (type 6577, 6587)](https://github.com/necroware/s7-vrm/issues/9)
 
 ## How to test a board which is not yet listed?
 
